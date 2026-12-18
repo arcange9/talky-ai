@@ -17,7 +17,23 @@
 [![WhatsApp Cloud API](https://img.shields.io/badge/Meta%20Cloud%20API-v21.0-25D366?logo=whatsapp&logoColor=white)](https://developers.facebook.com/docs/whatsapp/cloud-api)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
-[Overview](#-overview) · [Dual Modes](#-dual-mode-capabilities) · [Architecture](#️-system-architecture) · [Engineering Highlights](#-engineering-highlights) · [Quick Start](#-quick-start-local-development) · [Deployment](#️-zero-cost-production-deployment) · [Contributing](#-contributing) · [License](#-license--attribution)
+[Try it live](https://wa.me/250724026920?text=Hi%20Talky%20AI) · [Overview](#-overview) · [Dual Modes](#-dual-mode-capabilities) · [Architecture](#️-system-architecture) · [Engineering Highlights](#-engineering-highlights) · [Quick Start](#-quick-start-local-development) · [Deployment](#️-zero-cost-production-deployment) · [Contributing](#-contributing) · [License](#-license--attribution)
+
+<br />
+
+### 💬 Try it live on WhatsApp
+
+<a href="https://wa.me/250724026920?text=Hi%20Talky%20AI">
+  <img src="https://img.shields.io/badge/WhatsApp-Start%20chatting-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat with Talky AI on WhatsApp" />
+</a>
+
+**[wa.me/250724026920](https://wa.me/250724026920?text=Hi%20Talky%20AI)** — send `Hi Talky AI` to start.
+
+No app to install. Pick **Shop Assistant** or **Personal Assistant** in the first reply, then try:
+
+- *Shop mode:* paste an MTN MoMo SMS → it is recorded as a transaction
+- *Shop mode:* photo a notebook page → entries stage for your review before they post
+- *Either mode:* ask "who owes me?" or "what are my tasks today?"
 
 </div>
 
