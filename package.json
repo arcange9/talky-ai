@@ -1,0 +1,55 @@
+{
+  "name": "talky-ai",
+  "version": "1.0.0",
+  "description": "Talky AI — A free-tier WhatsApp AI Personal & Rwandan Shop Assistant built with Node.js, TypeScript, Google Gemini, Supabase, and Meta Cloud API.",
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arcange9/talky-ai.git"
+  },
+  "homepage": "https://github.com/arcange9/talky-ai#readme",
+  "bugs": {
+    "url": "https://github.com/arcange9/talky-ai/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"const fs=require('fs'),cp=require('child_process');const files=fs.readdirSync('tests').filter(f=>f.endsWith('.test.ts')).map(f=>'tests/'+f);cp.execFileSync(process.execPath,['-r','ts-node/register','--test',...files],{stdio:'inherit'});\""
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-bot",
+    "ai-assistant",
+    "gemini",
+    "supabase",
+    "typescript",
+    "rwanda",
+    "kinyarwanda",
+    "mobile-money",
+    "mtn-momo",
+    "bookkeeping",
+    "micro-commerce"
+  ],
+  "author": "Sam Musoni (nshh123) <nshutisam61@gmail.com>",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "@google/genai": "latest",
+    "@supabase/supabase-js": "^2.48.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.10",
+    "@types/node-cron": "^3.0.11",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.7.3"
+  }
+}
