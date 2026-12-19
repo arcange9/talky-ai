@@ -329,14 +329,6 @@ Contributions of all sizes—from fixing a typo in a Kinyarwanda prompt to imple
 
 ---
 
-## 📄 License & Attribution
-
-Distributed under the [**MIT License with Attribution Requirement**](./LICENSE).
-
-> **Attribution Notice:** You are free to use, modify, self-host, and build upon Talky AI (commercially or non-commercially), provided that **clear and visible credit to original author [Sam Musoni (`@arcange9`)](https://github.com/arcange9)** is retained in documentation, user interfaces (where applicable), or publications as specified in [`LICENSE`](./LICENSE).
-
----
-
 <div align="center">
 
 **Built with care in Kigali, Rwanda 🇷🇼 by [Sam Musoni](https://github.com/arcange9)**
