@@ -331,7 +331,7 @@ Contributions of all sizes—from fixing a typo in a Kinyarwanda prompt to imple
 
 <div align="center">
 
-**Built with care in Kigali, Rwanda 🇷🇼 by [Sam Musoni](https://github.com/arcange9)**
+**Built with care in Kigali, Rwanda 🇷🇼 by [Arcange Mukamyi Izere](https://github.com/arcange9)**
 
 *If Talky AI inspires your work or helps your community, consider starring ⭐ the repository and sharing it with fellow builders!*
 
