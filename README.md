@@ -148,7 +148,7 @@ flowchart TD
 
 | Layer | Technology | Free-Tier Production Role |
 |---|---|---|
-| **Runtime & Language** | Node.js `18+` · TypeScript `5.7` · Express `4` | Strict-typed HTTP webhook & cron server |
+| **Runtime & Language** | Node.js `22+` · TypeScript `5.9` · Express `5` | Strict-typed HTTP webhook & cron server |
 | **AI & Multimodal Engine** | Google Gemini (`@google/genai`) | Audio, image OCR, multilingual chat & 16 function-calling tools via Google AI Studio free tier |
 | **Database** | Supabase (PostgreSQL + `pgvector` ready) | 11 relational tables with Row Level Security (RLS) & atomic state claims |
 | **Messaging Transport** | Meta WhatsApp Cloud API (`v21.0`) | Official server-hosted WhatsApp Business messaging, media, buttons & templates |

@@ -1,7 +1,7 @@
 {
   "name": "talky-ai",
   "version": "1.0.0",
-  "description": "Talky AI \u2014 A free-tier WhatsApp AI Personal & Rwandan Shop Assistant built with Node.js, TypeScript, Google Gemini, Supabase, and Meta Cloud API.",
+  "description": "Talky AI — A free-tier WhatsApp AI Personal & Rwandan Shop Assistant built with Node.js, TypeScript, Google Gemini, Supabase, and Meta Cloud API.",
   "main": "dist/index.js",
   "repository": {
     "type": "git",
@@ -12,14 +12,14 @@
     "url": "https://github.com/arcange9/talky-ai/issues"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   },
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",
     "typecheck": "tsc --noEmit",
-    "test": "node -e \"const fs=require('fs'),cp=require('child_process');const files=fs.readdirSync('tests').filter(f=>f.endsWith('.test.ts')).map(f=>'tests/'+f);cp.execFileSync(process.execPath,['-r','ts-node/register','--test',...files],{stdio:'inherit'});\""
+    "test": "node -e \"const fs=require('fs'),cp=require('child_process');const files=fs.readdirSync('tests').filter(f=>f.endsWith('.test.ts')).map(f=>'tests/'+f);cp.execFileSync(process.execPath,['--import','tsx','--test',...files],{stdio:'inherit'});\""
   },
   "keywords": [
     "whatsapp",
@@ -49,7 +49,7 @@
     "@types/express": "^5.0.0",
     "@types/node": "^26.6.12",
     "@types/node-cron": "^4.6.0",
-    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.23.18",
     "typescript": "^5.9.3"
   }
 }
