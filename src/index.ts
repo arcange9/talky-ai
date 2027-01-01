@@ -5,8 +5,8 @@ import dns from 'dns';
 // Force IPv4 first for DNS resolution on Windows
 dns.setDefaultResultOrder('ipv4first');
 
-// Load environment variables from .env
-dotenv.config();
+// Load environment variables from .env (quiet: dotenv v17+ otherwise prints a startup banner)
+dotenv.config({ quiet: true });
 
 import { verifyWebhook, verifyWebhookSignature, handleWebhookEvent } from './controllers/webhook';
 import { initScheduler, runScheduledTasks } from './services/scheduler';
